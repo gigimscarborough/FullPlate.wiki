@@ -25,7 +25,8 @@ Postgres Database Schema
 |`rating`|decimal|not null, indexed   |
 |`price_range`|string|not null, indexed   |
 |`cuisine_type`|string|not null, indexed   |
-|`website`|text||
+|`website_url`|text||
+|`image_urls`|text||
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
