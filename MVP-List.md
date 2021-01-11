@@ -38,10 +38,3 @@ Open Table Clone is a web application that allows users to seamlessly view, disc
 * **Bonus:** points system for bookings and usage of site
 
 
-
-User Auth
--Email
--firstname
--lastname
--password
--Dining City
