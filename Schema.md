@@ -17,8 +17,8 @@ Postgres Database Schema
 |`id`|integer|not null, primary key   |
 |`name`|string|not null, indexed|
 |`city_id`|integer|not null, foreign key|
-|`address`|text|not null|
-|`phone_number`|text|not null|
+|`address`|string|not null|
+|`phone_number`|string|not null|
 |`description`|text|not null|
 |`opening-time`|time|not null|
 |`closing_time`|time|not null|
