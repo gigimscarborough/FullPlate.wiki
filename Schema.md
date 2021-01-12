@@ -6,7 +6,7 @@ Postgres Database Schema
 |`email`   | string  |not null, unique  |
 |`first_name` |string   |not null   |
 |`last_name`   |string   |not null   |
-|`dining_city`   |string   |not null   |
+|`dining_city_id`   |integer   |not null   |
 |`password_digest`   |string   |not null   |
 |`session_token`   |string   |not null, unique, indexed   |
 |`created_at`   |datetime  |not null   |
@@ -16,7 +16,7 @@ Postgres Database Schema
 |---|---|---|
 |`id`|integer|not null, primary key   |
 |`name`|string|not null, indexed|
-|`city`|string|not null|
+|`city_id`|integer|not null, foreign key|
 |`address`|text|not null|
 |`phone_number`|text|not null|
 |`description`|text|not null|
@@ -43,6 +43,14 @@ Postgres Database Schema
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
+|cities  | data type  |  details |
+|---|---|---|
+|`id`|integer|not null, primary key|
+|`name`|integer|not null, indexed|
+|`state`|integer|not null, indexed|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+
 |reviews  | data type  |  details |
 |---|---|---|
 |`id`|integer|not null, primary key|
@@ -61,5 +69,6 @@ Postgres Database Schema
 |`user_id`|integer|not null, indexed, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
+
 
 (Wasn't sure if I needed a separate table for favorites)
