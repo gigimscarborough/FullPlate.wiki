@@ -46,8 +46,8 @@ Postgres Database Schema
 |cities  | data type  |  details |
 |---|---|---|
 |`id`|integer|not null, primary key|
-|`name`|integer|not null, indexed|
-|`state`|integer|not null, indexed|
+|`name`|string|not null, indexed|
+|`state`|string|not null, indexed|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
