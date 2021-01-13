@@ -4,6 +4,7 @@
                 id: 2,
                 email: 'codelover123@cats.com',
                 first_name: "Larry",
+                last_name: "Wilson"
                 dining_city_id: 1
             }
         },
@@ -12,6 +13,7 @@
                 id: 1,
                 name: "Trattoria Marche",
                 address: '532 Avenue D, New York, NY, 11021',
+                city_id: 1
                 phoneNumber: '(347)567-8632',
                 description: "Quaint local Italian eatery serving up Italian classics and modern specialities alike.",
                 openingTime: 11:00:00,
@@ -63,123 +65,13 @@
             }
         }
 
-        restaurantReservations{
-            1: {
-                id: 1,
-                userId: 2,
-                restaurantId: 1
-            },
-            2: {
-                id: 2,
-                userId: 3,
-                restaurantId: 1
-            }
-        }
-
-        restaurantsReserved{
-            1: {
-                id: 1,
-                userId: 2,
-                restaurantId: 1
-            },
-            2: {
-                id: 2,
-                userId: 2,
-                restaurantId: 35
-            }
-        }
-
-        localResautrants{
-            1: {
-                id: 1,
-                userId: 2,
-                restaurantId: 1
-            },
-            2: {
-                id: 2,
-                userId: 2,
-                restaurantId: 11
-            }
-
-        }
-
-        dinersLocal{
-            1: {
-                id: 1,
-                userId: 42,
-                restaurantId: 1
-            },
-            2: {
-                id: 2,
-                userId: 35,
-                restaurantId: 1
-            }
-
-        }
-
-        favoriteResautrants{
-            1: {
-                id: 1,
-                userId: 2,
-                restaurantId: 1
-            },
-            2: {
-                id: 2,
-                userId: 2,
-                restaurantId: 11
-            }
-
-        }
-
-        guestFavorites{
-            1: {
-                id: 1,
-                userId: 2,
-                restaurantId: 1
-            },
-            2: {
-                id: 2,
-                userId: 70,
-                restaurantId: 1
-            }
-
-        }
-
-        reviewedResautrants{
-            1: {
-                id: 1,
-                userId: 2,
-                restaurantId: 1
-            },
-            2: {
-                id: 2,
-                userId: 2,
-                restaurantId: 11
-            }
-
-        }
-
-        guestReviews{
-            1: {
-                id: 1,
-                userId: 2,
-                restaurantId: 1
-            },
-            2: {
-                id: 2,
-                userId: 70,
-                restaurantId: 1
-            }
-
-        }
-
         ui: {
             loading: true / false
         },
 
         errors: {
             login: ["Incorrect username/password combination"],
-            resForm: ["Resevation details cannot be blank"],
+            resForm: ["Reservation details cannot be blank"],
             reviewForm: ["Review details cannot be blank"],
         },
 
