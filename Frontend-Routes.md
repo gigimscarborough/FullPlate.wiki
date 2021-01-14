@@ -21,6 +21,8 @@
     * ReviewsIndex
        * ReviewIndexItem
     * ReservationForm
+* `/restaurants/:restaurantId/reviews/new`
+  * ReviewForm
 * `/users/:userId`
   * UserShow 
     * ReservationIndex
