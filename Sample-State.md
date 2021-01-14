@@ -53,7 +53,11 @@
                 authorId: 2,
                 body: "Came to Trattoria Marche last week on a date. Ordered the calcio e pepe and it was divine. Great wine selection. Definitely will return!",
                 visited: 2020 - 01 - 25,
-                rating: 5
+                value_rating: 4,
+                ambience_rating: 4,
+                food_rating: 5.
+                service_rating: 4.
+                overall_rating: 4.25
             }
         }
 
