@@ -2,15 +2,19 @@ Open Table Clone is a web application that allows users to seamlessly view, disc
 
 **1. Hosting on Heroku(1/19/20)**
 
-**2. User account creation, login, demo/guest account login( 2 Days 1/21/21)**
+**2. User auth, account creation, login, demo/guest account login( 2 Days 1/21/21)**
 - Users can sign up, sign in, and log out.
+- Sign in/Signup form will be via modal
 - Users can use a demo account to view additional site features.
 - Users must be logged in to book table reservations
 - Users will have a primary dining city
+- Users will see error messages when login/signup fails
+- Users will be able to end session by clicking a logout button
 
 **3. Restaurant creation features and search(2 days 1/23/21)**
 - Restaurant will have a display page with restaurant details
 - Users will be able to search restaurants by attributes
+- Main/root page build out and design
 
 **4.Reservations(2/3 days 1/25/21)**
 - Users may create, read, update, and delete reservations
