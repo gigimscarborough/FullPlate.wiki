@@ -22,7 +22,6 @@ Postgres Database Schema
 |`description`|text|not null|
 |`opening-time`|time|not null|
 |`closing_time`|time|not null|
-|`rating`|decimal|not null, indexed |
 |`price_range`|string|not null, indexed   |
 |`cuisine_type`|string|not null, indexed   |
 |`website_url`|text||
