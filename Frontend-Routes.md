@@ -8,7 +8,7 @@
 ## **Component Routes**
 * `/`
   *  Landing Page
-     * Signup/Login Modal Component
+     * Signup/Login ModalComponent
 * `/restaurants`
   * RestaurantIndex
     * RestaurantIndexItem
