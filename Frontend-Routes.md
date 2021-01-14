@@ -8,10 +8,7 @@
 ## **Component Routes**
 * `/`
   *  Landing Page
-* `/signup`
-  * Session Form
-* `/login`
-  * Session Form
+     * Signup/Login Modal Component
 * `/restaurants`
   * RestaurantIndex
     * RestaurantIndexItem
@@ -26,6 +23,8 @@
   * ReviewForm
 * `/users/:userId`
   * UserShow 
+     ( can visit route when logged in with matching user id else redirect to 
+      splash)
     * ReservationIndex
        * ReservationIndexItem
     * FavoritesIndex
