@@ -18,7 +18,6 @@
                 description: "Quaint local Italian eatery serving up Italian classics and modern specialities alike.",
                 openingTime: 11:00:00,
                 closingTime: 22:00:00,
-                rating: 4.35,
                 cuisineType: "Italian",
                 websiteUrl: 'https://www.trattoriamarche.com/menu/',
                 imageUrls: ['https://www.tastypics4u.com/3/images/pasta/1', 'https://www.tastypics3.com/3/images/vealparmigiana/', 'https://www.foodiesfans.com/5/images/calcioepepe/']
