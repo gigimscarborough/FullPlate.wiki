@@ -13,6 +13,7 @@
 ### `restaurant`
 * `GET /api/restaurants`- return a index of restaurants
 * `GET /api/restaurants/:id`- restaurant show page
+* `GET /api/search`- returns a custom search of restaurants
 ### `reservations`
 * `GET /api/reservations`- shows a users reservation index
 * `POST /api/reservations`- make a reservation
