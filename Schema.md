@@ -73,7 +73,6 @@ Postgres Database Schema
 |`name`|string|not null, indexed|
 |`state`|string|not null, indexed|
 |`country`|string|not null|
-|`neighborhood`|string|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * a `city` has many `restaurants`
