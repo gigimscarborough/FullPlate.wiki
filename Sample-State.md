@@ -40,6 +40,7 @@
                 id: 1,
                 name: "New York",
                 state: "NY",
+                country: "United States"
                 date: 2020 - 01 - 25,
                 time: 14: 45: 00
             }
