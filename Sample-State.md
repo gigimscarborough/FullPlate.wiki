@@ -5,7 +5,7 @@
                 email: 'codelover123@cats.com',
                 first_name: "Larry",
                 last_name: "Wilson"
-                dining_city_id: 1
+                dining_city: "New York"
             }
         },
         restaurants: {
@@ -13,14 +13,13 @@
                 id: 1,
                 name: "Trattoria Marche",
                 address: '532 Avenue D, New York, NY, 11021',
-                city_id: 1
+                city: "New York"
                 phoneNumber: '(347)567-8632',
                 description: "Quaint local Italian eatery serving up Italian classics and modern specialities alike.",
                 openingTime: 11:00:00,
                 closingTime: 22:00:00,
                 cuisineType: "Italian",
-                websiteUrl: 'https://www.trattoriamarche.com/menu/',
-                imageUrls: ['https://www.tastypics4u.com/3/images/pasta/1', 'https://www.tastypics3.com/3/images/vealparmigiana/', 'https://www.foodiesfans.com/5/images/calcioepepe/']
+                websiteUrl: 'https://www.trattoriamarche.com/menu/'
             }        
         },
           
@@ -32,17 +31,6 @@
                 guestCount: 5,
                 date: 2020-01-25,
                 time: 14:45:00
-            }
-        }
-
-        cities: {
-            1: {
-                id: 1,
-                name: "New York",
-                state: "NY",
-                country: "United States"
-                date: 2020 - 01 - 25,
-                time: 14: 45: 00
             }
         }
 
